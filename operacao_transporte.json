@@ -1,0 +1,323 @@
+{
+  "AdicionarOperacaoTransporteRequest": {
+    "Integrador": "1c0dfb9d-b4a2-4942-97a0-3398b9713d78",
+    "Versao": 8,
+    "TipoViagem": "Padrao",
+    "TipoPagamento": "TransferenciaBancaria",
+    "MatrizCNPJ": "82809088000747",
+    "FilialCNPJ": "82809088000747",
+    "IdOperacaoCliente": "b3231140aa1645c3b6a25cf9ec523f1a",
+    "DataInicioViagem": "2026-05-31T17:56:51.9769295-03:00",
+    "DataFimViagem": "2026-06-05T17:17:00",
+    "CodigoNCMNaturezaCarga": 1,
+    "PesoCarga": 21574.637,
+    "TipoEmbalagem": "Caixa",
+    "EntregaDocumentacao": "Cliente",
+    "QuantidadeSaques": null,
+    "QuantidadeTransferencias": null,
+    "ValorSaques": null,
+    "ValorTransferencias": null,
+    "CodigoTipoCarga": 4,
+    "AltoDesempenho": false,
+    "Viagens": [
+      {
+        "DocumentoViagem": "132007188/132007188_26040271",
+        "CodigoMunicipioOrigem": "2616407",
+        "CodigoMunicipioDestino": "2607208",
+        "CepOrigem": "55613900",
+        "CepDestino": "55594900",
+        "LatitudeOrigem": -8.1286072,
+        "LongitudeOrigem": -35.2979382,
+        "LatitudeDestino": -8.398109,
+        "LongitudeDestino": -35.0609851,
+        "DistanciaPercorrida": 88,
+        "Valores": {
+          "TotalOperacao": 2821.78,
+          "TotalViagem": 2821.78,
+          "TotalDeAdiantamento": 0.00,
+          "TotalDeQuitacao": 2821.78,
+          "Combustivel": 0,
+          "Pedagio": 0.00,
+          "OutrosCreditos": 0,
+          "Seguro": 0.00,
+          "OutrosDebitos": 0
+        },
+        "TipoPagamento": "TransferenciaBancaria",
+        "InformacoesBancarias": {
+          "InstituicaoBancaria": "237",
+          "Agencia": "3161-5",
+          "Conta": "436-7",
+          "TipoConta": "ContaCorrente"
+        },
+        "NotasFiscais": [
+          {
+            "Numero": "6854056",
+            "Serie": "005",
+            "Data": "2026-05-31T17:32:53.74",
+            "ValorTotal": 78099.98,
+            "ValorDaMercadoriaPorUnidade": 0.00,
+            "CodigoNCMNaturezaCarga": 1,
+            "UnidadeDeMedidaDaMercadoria": "Kg",
+            "TipoDeCalculo": "QuebraIntegral",
+            "ValorDoFretePorUnidadeDeMercadoria": 0.00,
+            "QuantidadeDaMercadoriaNoEmbarque": 3528.240,
+            "ToleranciaDePerdaDeMercadoria": {
+              "Tipo": "ValorAbsoluto",
+              "Valor": 0.00
+            },
+            "DiferencaDeFrete": {
+              "Tipo": "Integral",
+              "Base": "QuantidadeDesembarque",
+              "Tolerancia": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemGanho": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemPerda": { "Tipo": "Absoluto", "Valor": 0.00 }
+            }
+          },
+          {
+            "Numero": "6854057",
+            "Serie": "005",
+            "Data": "2026-05-31T17:32:53.74",
+            "ValorTotal": 56478.58,
+            "ValorDaMercadoriaPorUnidade": 0.00,
+            "CodigoNCMNaturezaCarga": 1,
+            "UnidadeDeMedidaDaMercadoria": "Kg",
+            "TipoDeCalculo": "QuebraIntegral",
+            "ValorDoFretePorUnidadeDeMercadoria": 0.00,
+            "QuantidadeDaMercadoriaNoEmbarque": 3528.240,
+            "ToleranciaDePerdaDeMercadoria": {
+              "Tipo": "ValorAbsoluto",
+              "Valor": 0.00
+            },
+            "DiferencaDeFrete": {
+              "Tipo": "Integral",
+              "Base": "QuantidadeDesembarque",
+              "Tolerancia": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemGanho": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemPerda": { "Tipo": "Absoluto", "Valor": 0.00 }
+            }
+          },
+          {
+            "Numero": "6854058",
+            "Serie": "005",
+            "Data": "2026-05-31T17:32:53.74",
+            "ValorTotal": 6221.95,
+            "ValorDaMercadoriaPorUnidade": 0.00,
+            "CodigoNCMNaturezaCarga": 1,
+            "UnidadeDeMedidaDaMercadoria": "Kg",
+            "TipoDeCalculo": "QuebraIntegral",
+            "ValorDoFretePorUnidadeDeMercadoria": 0.00,
+            "QuantidadeDaMercadoriaNoEmbarque": 3528.240,
+            "ToleranciaDePerdaDeMercadoria": {
+              "Tipo": "ValorAbsoluto",
+              "Valor": 0.00
+            },
+            "DiferencaDeFrete": {
+              "Tipo": "Integral",
+              "Base": "QuantidadeDesembarque",
+              "Tolerancia": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemGanho": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemPerda": { "Tipo": "Absoluto", "Valor": 0.00 }
+            }
+          },
+          {
+            "Numero": "6854059",
+            "Serie": "005",
+            "Data": "2026-05-31T17:32:53.74",
+            "ValorTotal": 74572.19,
+            "ValorDaMercadoriaPorUnidade": 0.00,
+            "CodigoNCMNaturezaCarga": 1,
+            "UnidadeDeMedidaDaMercadoria": "Kg",
+            "TipoDeCalculo": "QuebraIntegral",
+            "ValorDoFretePorUnidadeDeMercadoria": 0.00,
+            "QuantidadeDaMercadoriaNoEmbarque": 3528.240,
+            "ToleranciaDePerdaDeMercadoria": {
+              "Tipo": "ValorAbsoluto",
+              "Valor": 0.00
+            },
+            "DiferencaDeFrete": {
+              "Tipo": "Integral",
+              "Base": "QuantidadeDesembarque",
+              "Tolerancia": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemGanho": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemPerda": { "Tipo": "Absoluto", "Valor": 0.00 }
+            }
+          }
+        ]
+      },
+      {
+        "DocumentoViagem": "132007188/132007188_26040272",
+        "CodigoMunicipioOrigem": "2616407",
+        "CodigoMunicipioDestino": "2607208",
+        "CepOrigem": "55613900",
+        "CepDestino": "69099045",
+        "LatitudeOrigem": -8.1286072,
+        "LongitudeOrigem": -35.2979382,
+        "LatitudeDestino": -3.1190275,
+        "LongitudeDestino": -60.0217314,
+        "DistanciaPercorrida": 88,
+        "TipoPagamento": "TransferenciaBancaria",
+        "InformacoesBancarias": {
+          "InstituicaoBancaria": "237",
+          "Agencia": "3161-5",
+          "Conta": "436-7",
+          "TipoConta": "ContaCorrente"
+        },
+        "NotasFiscais": [
+          {
+            "Numero": "6854060",
+            "Serie": "005",
+            "Data": "2026-05-31T17:32:53.74",
+            "ValorTotal": 37290.14,
+            "ValorDaMercadoriaPorUnidade": 0.00,
+            "CodigoNCMNaturezaCarga": 1,
+            "UnidadeDeMedidaDaMercadoria": "Kg",
+            "TipoDeCalculo": "QuebraIntegral",
+            "ValorDoFretePorUnidadeDeMercadoria": 0.00,
+            "QuantidadeDaMercadoriaNoEmbarque": 3161.294,
+            "ToleranciaDePerdaDeMercadoria": {
+              "Tipo": "ValorAbsoluto",
+              "Valor": 0.00
+            },
+            "DiferencaDeFrete": {
+              "Tipo": "Integral",
+              "Base": "QuantidadeDesembarque",
+              "Tolerancia": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemGanho": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemPerda": { "Tipo": "Absoluto", "Valor": 0.00 }
+            }
+          }
+        ]
+      },
+      {
+        "DocumentoViagem": "132007188/132007188_26040273",
+        "CodigoMunicipioOrigem": "2616407",
+        "CodigoMunicipioDestino": "2607208",
+        "CepOrigem": "55613900",
+        "CepDestino": "69060020",
+        "LatitudeOrigem": -8.1286072,
+        "LongitudeOrigem": -35.2979382,
+        "LatitudeDestino": -3.1190275,
+        "LongitudeDestino": -60.0217314,
+        "DistanciaPercorrida": 88,
+        "TipoPagamento": "TransferenciaBancaria",
+        "InformacoesBancarias": {
+          "InstituicaoBancaria": "237",
+          "Agencia": "3161-5",
+          "Conta": "436-7",
+          "TipoConta": "ContaCorrente"
+        },
+        "NotasFiscais": [
+          {
+            "Numero": "6854061",
+            "Serie": "005",
+            "Data": "2026-05-31T17:32:53.74",
+            "ValorTotal": 56218.92,
+            "ValorDaMercadoriaPorUnidade": 0.00,
+            "CodigoNCMNaturezaCarga": 1,
+            "UnidadeDeMedidaDaMercadoria": "Kg",
+            "TipoDeCalculo": "QuebraIntegral",
+            "ValorDoFretePorUnidadeDeMercadoria": 0.00,
+            "QuantidadeDaMercadoriaNoEmbarque": 4300.383,
+            "ToleranciaDePerdaDeMercadoria": {
+              "Tipo": "ValorAbsoluto",
+              "Valor": 0.00
+            },
+            "DiferencaDeFrete": {
+              "Tipo": "Integral",
+              "Base": "QuantidadeDesembarque",
+              "Tolerancia": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemGanho": { "Tipo": "Absoluto", "Valor": 0.00 },
+              "MargemPerda": { "Tipo": "Absoluto", "Valor": 0.00 }
+            }
+          }
+        ]
+      }
+    ],
+    "Impostos": {
+      "IRRF": 0.00,
+      "SestSenat": 0.00,
+      "INSS": 0.00,
+      "ISSQN": 0,
+      "OutrosImpostos": 0
+    },
+    "Pagamentos": [
+      {
+        "IdPagamentoCliente": "12265_2",
+        "DataDeLiberacao": "2026-06-05T17:17:00",
+        "Valor": 2821.78,
+        "TipoPagamento": "TransferenciaBancaria",
+        "Categoria": "Quitacao",
+        "Documento": "132007188",
+        "InformacoesBancarias": {
+          "InstituicaoBancaria": "237",
+          "Agencia": "3161-5",
+          "Conta": "436-7",
+          "TipoConta": "ContaCorrente"
+        },
+        "TipoChavePix": null,
+        "CpfCnpjCreditado": "82809088000747",
+        "IndicadorPagamento": "AVista",
+        "NumeroParcela": 0
+      }
+    ],
+    "Contratado": {
+      "CpfOuCnpj": "82809088000747",
+      "RNTRC": "19340"
+    },
+    "Motorista": {
+      "CpfOuCnpj": "93238088491",
+      "CNH": "384487777",
+      "Celular": {
+        "DDD": "81",
+        "Numero": "988903630"
+      }
+    },
+    "Destinatario": {
+      "NomeOuRazaoSocial": "TECON SUAPE S A",
+      "CpfOuCnpj": "04471564000163",
+      "Endereco": {
+        "Bairro": "PORTO DE SUAPE",
+        "Rua": "AVENIDA PORTUARIA",
+        "Numero": "S/N",
+        "Complemento": "",
+        "CEP": "55594-900",
+        "CodigoMunicipio": "2607208"
+      },
+      "ResponsavelPeloPagamento": false
+    },
+    "Contratante": {
+      "NomeOuRazaoSocial": "BRF S.A.",
+      "CpfOuCnpj": "01838723016201",
+      "Endereco": {
+        "Bairro": "DISTRITO INDUSTRIAL",
+        "Rua": "ROD PE 050 KM 2 SL 3 PREDIO 2",
+        "Numero": "S/N",
+        "Complemento": "",
+        "CEP": "55613-900",
+        "CodigoMunicipio": "2616407"
+      },
+      "ResponsavelPeloPagamento": true,
+      "RNTRC": "0"
+    },
+    "TomadorServico": {
+      "NomeOuRazaoSocial": "BRF S.A.",
+      "CpfOuCnpj": "01838723016201",
+      "Endereco": {
+        "Bairro": "DISTRITO INDUSTRIAL",
+        "Rua": "ROD PE 050 KM 2 SL 3 PREDIO 2",
+        "Numero": "S/N",
+        "Complemento": "",
+        "CEP": "55613-900",
+        "CodigoMunicipio": "2616407"
+      },
+      "EMail": "cte@brf-br.com",
+      "ResponsavelPeloPagamento": true
+    },
+    "Veiculos": [
+      { "Placa": "FOC9A54" },
+      { "Placa": "SWM4E39" }
+    ],
+    "ComposicaoVeicular": true,
+    "RetornoVazio": false
+  }
+}
